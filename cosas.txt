@@ -1,0 +1,7 @@
+//crear una base de datos
+//convexion con el cliente (bd)
+    //url db
+    //key
+//tener datos en la base
+//listar en nuestra pagina
+//hook recibir e insertar
